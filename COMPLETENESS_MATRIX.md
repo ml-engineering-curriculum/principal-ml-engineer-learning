@@ -2,7 +2,7 @@
 
 ML Engineering Curriculum · Level 48 · [learning](https://github.com/ml-engineering-curriculum/principal-ml-engineer-learning) · [solutions](https://github.com/ml-engineering-curriculum/principal-ml-engineer-solutions)
 
-_Generated 2026-11-03 by `aicg org completeness`._
+_Generated 2026-12-20 by `aicg org completeness`._
 
 **Overall: 50%**
 
@@ -19,7 +19,7 @@ _Generated 2026-11-03 by `aicg org completeness`._
 | `mod-502-org-and-industry-ml-strategy` | ✅ Complete | 25,661 | 7 | 5 | — | 0/5 |
 | `mod-503-north-star-applied-ml-architecture` | ✅ Complete | 35,928 | 8 | 5 | — | 0/5 |
 | `mod-504-cross-org-influence-without-authority` | ✅ Complete | 37,951 | 6 | 4 | — | 0/4 |
-| `mod-505-principal-mentorship-and-technical-bar` | ✅ Complete | 42,151 | 6 | 4 | — | 0/4 |
+| `mod-505-principal-mentorship-and-technical-bar` | ✅ Complete | 42,077 | 6 | 4 | — | 0/4 |
 | `mod-506-industry-influence-and-external-voice` | ✅ Complete | 38,657 | 6 | 4 | — | 0/4 |
 
 ## How this is calculated
